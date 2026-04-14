@@ -1,0 +1,8 @@
+2026-04-14 | INFO | Placing order: BTCUSDT BUY MARKET qty=0.001
+2026-04-14 | INFO | API Response: {...}
+2026-04-14 | ERROR | Order failed: Invalid quantity2026-04-14 22:29:47,791 | INFO | Placing order: BTCUSDT BUY MARKET qty=0.001 price=None
+2026-04-14 22:29:48,063 | INFO | API Response: {}
+2026-04-14 22:34:59,236 | INFO | Placing order: BTCUSDT BUY MARKET qty=0.001 price=None
+2026-04-14 22:34:59,503 | INFO | API Response: {}
+2026-04-14 22:35:12,919 | INFO | Placing order: BTCUSDT SELL LIMIT qty=0.001 price=60000.0
+2026-04-14 22:35:13,218 | INFO | API Response: {}
